@@ -1,17 +1,17 @@
-name: "Webhook"
-guid: "71552A5A-5C5C-4350-A2AE-EBE451A30173"
-imageUrl: "https://repo.jellyfin.org/releases/plugin/images/jellyfin-plugin-webhook.png"
-version: 22
+name: "Webhook Enhanced"
+guid: "fd4a0d69-691b-4698-b965-301c8e9b3694"
+imageUrl: "https://raw.githubusercontent.com/zachjmurphy1/Webhook-Enhanced/refs/heads/main/.github/assets/Webhook-Enhanced.png"
+version: 1
 targetAbi: "12.0.0.0"
 framework: "net10.0"
-owner: "jellyfin"
-overview: "Sends notifications."
+owner: "Zach J Murphy"
+overview: "Sends notifications to various platforms & services via webhooks."
 description: >
-  Sends notifications to destinations via webhooks.
+  Sends notifications to various platforms & services via webhooks.
 
 category: "Administration"
 artifacts:
-  - "Jellyfin.Plugin.Webhook.dll"
+  - "Webhook.Enhanced.dll"
   - "Handlebars.dll"
   - "MailKit.dll"
   - "MimeKit.dll"
@@ -19,6 +19,7 @@ artifacts:
   - "MQTTnet.dll"
   - "MQTTnet.Extensions.ManagedClient.dll"
 changelog: |-
+  - Add Live TV (IPTV) playback notifications (EnableLiveTv, IsLiveTv template flag) @torhve
   - Unstable: Update to latest Jellyfin preview packages (#387) @crobibero, @jellyfin-bot
   - Construct SMTP addresses by parsing (#324) @andrasmaroy
   - Fix color formatting in Discord template (#390) @espdesign
