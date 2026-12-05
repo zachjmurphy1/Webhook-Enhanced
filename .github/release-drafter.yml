@@ -1,4 +1,4 @@
-_extends: jellyfin-meta-plugins
+_extends: Jellyfin-Meta
 
 template: |
   ## :sparkles: What's New
