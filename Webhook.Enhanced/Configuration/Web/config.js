@@ -835,10 +835,6 @@ export default function (view) {
             findParentBySelector(e.target, '[data-config-wrapper]').remove();
         },
         getConfig: function (e) {
-            e.preventDefault();
-
-            Dashboard.showLoadingMsg();
-
             const config = {};
             config.ItemNotificationDelay = parseInt(document.querySelector("#txtItemNotificationDelay").value, 10) || 5;
             config.ServerUrl = document.querySelector("#txtServerUrl").value;
