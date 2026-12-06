@@ -1,9 +1,7 @@
 {
+    "content": " ",
+    "username": "MurphyTV",
 {{#if_equals NotificationType 'ItemAdded'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -80,10 +78,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'Generic'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "NotificationType: {{NotificationType}}\n{{{Name}}}"
@@ -91,10 +85,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PlaybackStart'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -115,10 +105,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PlaybackProgress'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -137,10 +123,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PlaybackStop'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -172,10 +154,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'SubtitleDownloadFailure'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -195,10 +173,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'AuthenticationFailure'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "title": "🚫 Authentication Failure",
@@ -212,10 +186,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'AuthenticationSuccess'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "title": "✅ Authentication Success",
@@ -232,10 +202,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'SessionStart'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "title": "⚡ User Active",
@@ -252,10 +218,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PendingRestart'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Restart pending for server: `{{{ServerName}}}`.",
@@ -264,10 +226,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'TaskCompleted'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
         {{#if_equals ResultStatus 'Completed'}}
@@ -300,10 +258,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginInstallationCancelled'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Installation of plugin `{{PluginName}} ({{PluginVersion}})` has been canceled.",
@@ -312,10 +266,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginInstallationFailed'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Installation of plugin `{{PluginName}} ({{PluginVersion}})` has failed: {{ExceptionMessage}}.",
@@ -324,10 +274,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginInstalled'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Plugin `{{PluginName}} ({{PluginVersion}})` has been installed. A restart may be required.",
@@ -336,10 +282,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginInstalling'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Installing plugin `{{PluginName}} ({{PluginVersion}})`...",
@@ -348,10 +290,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginUninstalled'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Plugin `{{PluginName}} ({{PluginVersion}})` has been uninstalled. A restart may be required.",
@@ -360,10 +298,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'PluginUpdated'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "Plugin `{{PluginName}} ({{PluginVersion}})` has been updated. A restart may be required.\nChangelog: {{PluginChangelog}}",
@@ -372,10 +306,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserCreated'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "A new user account named `{{{NotificationUsername}}}` was created on `{{{ServerName}}}`.",
@@ -384,10 +314,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserDeleted'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "The user account named `{{{NotificationUsername}}}` has been deleted from `{{{ServerName}}}`.",
@@ -396,10 +322,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserLockedOut'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -415,10 +337,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserPasswordChanged'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "thumbnail":{
@@ -430,10 +348,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserUpdated'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "thumbnail":{
@@ -445,10 +359,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'UserDataSaved'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -468,10 +378,6 @@
     ]
 {{else}}
 {{#if_equals NotificationType 'ItemDeleted'}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "author": {
@@ -491,10 +397,6 @@
         }
     ]
 {{else}}
-    "content": "{{MentionType}}",
-    "allowed_mentions": {{{AllowedMentions}}},
-    "avatar_url": "{{AvatarUrl}}",
-    "username": "{{BotUsername}}",
     "embeds": [
         {
             "description": "The handlebars template received an unknown notification with type `{{NotificationType}}`. An administrator may need to remove this notification type or adjust the template."
