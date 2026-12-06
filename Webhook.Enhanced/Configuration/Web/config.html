@@ -22,6 +22,9 @@
             <button id="btnAddDiscord" is="emby-button" type="button" class="raised button block">
                 <span>Add Discord Destination</span>
             </button>
+            <button id="btnAddFluxer" is="emby-button" type="button" class="raised button block">
+                <span>Add Fluxer Destination</span>
+            </button>
             <button id="btnAddGeneric" is="emby-button" type="button" class="raised button block">
                 <span>Add Generic Destination</span>
             </button>
@@ -81,11 +84,11 @@
     <template id="template-base">
         <div class="inputContainer">
             <input is="emby-input" type="text" data-name="txtWebhookName" required="required" label="Webhook Name:"/>
-            <span>The webhook name (for display only)</span>
+            <span>The Webhook Name (Display Only)</span>
         </div>
         <div class="inputContainer">
             <input is="emby-input" type="text" data-name="txtWebhookUri" required="required" label="Webhook Url:"/>
-            <span>The webhook destination url</span>
+            <span>The Webhook Destination URL</span>
         </div>
         <div class="inputContainer">
             <label>Status:</label>
@@ -140,15 +143,15 @@
             </label>
             <label class="checkboxContainer">
                 <input is="emby-checkbox" type="checkbox" data-name="chkSendAllProperties"/>
-                <span>Send All Properties (ignores template)</span>
+                <span>Send All Properties (Ignores Template)</span>
             </label>
             <label class="checkboxContainer">
                 <input is="emby-checkbox" type="checkbox" data-name="chkTrimWhitespace"/>
-                <span>Trim leading and trailing whitespace from message body before sending</span>
+                <span>Trim Leading & Trailing Whitespace</span>
             </label>
             <label class="checkboxContainer">
                 <input is="emby-checkbox" type="checkbox" data-name="chkSkipEmptyMessageBody"/>
-                <span>Do not send when message body is empty</span>
+                <span>Don't Send When Message Body is Empty</span>
             </label>
         </div>
         <div class="inputContainer">
@@ -172,6 +175,30 @@
                 <option value="Here">@here</option>
                 <option value="None">None</option>
             </select>
+        </div>
+        <div class="inputContainer">
+            <label>Embed Color</label>
+            <input type="color" data-name="EmbedColor" is="emby-input" style="height: 2.2em;"/>
+            <input type="text" is="emby-input" data-name="txtEmbedColor"/>
+        </div>
+    </template>
+
+    <template id="template-fluxer">
+        <div class="inputContainer">
+            <input is="emby-input" type="text" data-name="txtAvatarUrl" label="Avatar Url:"/>
+            <span>Optional Image URL Used As The Avatar</span>
+        </div>
+        <div class="inputContainer">
+            <input is="emby-input" type="text" data-name="txtUsername" label="Webhook Username:"/>
+            <span>Optional Username Override for this message.</span>
+        </div>
+        <div class="selectContainer">
+            <select is="emby-select" data-name="ddlMentionType" label="Mention Type:">
+                <option value="Everyone">@everyone / @here</option>
+                <option value="Here">@here</option>
+                <option value="None">None</option>
+            </select>
+            <span>Fluxer uses the "everyone" allowed-mention type for both @everyone and @here.</span>
         </div>
         <div class="inputContainer">
             <label>Embed Color</label>

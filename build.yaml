@@ -1,7 +1,7 @@
 name: "Webhook Enhanced"
 guid: "fd4a0d69-691b-4698-b965-301c8e9b3694"
 imageUrl: "https://raw.githubusercontent.com/zachjmurphy1/Webhook-Enhanced/refs/heads/main/.github/assets/Webhook-Enhanced.png"
-version: 2
+version: 3
 targetAbi: "12.0.0.0"
 framework: "net10.0"
 owner: "Zach J Murphy"
@@ -19,4 +19,5 @@ artifacts:
   - "MQTTnet.dll"
   - "MQTTnet.Extensions.ManagedClient.dll"
 changelog: |-
-  - Fixed: Uncaught TypeError: can't access property "preventDefault", e is undefined
+  - Add Fluxer Destination
+  - Add Ntfy Webhook Preset

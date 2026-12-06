@@ -92,9 +92,9 @@ See [Templates](WebhookEnhanced/Templates) for sample templates.
         - Playback client name
     - Client
         - Playback client name
-    - RemoteEndPoint 
+    - RemoteEndPoint
         - IP Address of client
-        
+
 - BaseItem:
     - Timestamp
         - Current server time local
@@ -294,6 +294,12 @@ See [Templates](WebhookEnhanced/Templates) for sample templates.
     - EmbedColor
     - AvatarUrl
     - BotUsername
+- Fluxer
+    - MentionType
+    - AllowedMentions
+    - EmbedColor
+    - AvatarUrl
+    - BotUsername
 - Gotify
     - Priority
 - Pushbullet
@@ -311,5 +317,4 @@ See [Templates](WebhookEnhanced/Templates) for sample templates.
     - BotUsername
     - SlackIconUrl
 
-Future events can be created
-from https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Server.Implementations/Events/EventingServiceCollectionExtensions.cs
+Future events can be created from [here](https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Server.Implementations/Events/EventingServiceCollectionExtensions.cs)
